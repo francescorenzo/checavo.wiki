@@ -1,5 +1,3 @@
-# Come leggere i risultati
-
 CheCavo risponde a quattro domande: **ricarica**, **video**, **audio** e **dati**. Accanto a ogni risposta c'è un'etichetta colorata che dice **quanto è sicura**.
 
 ## Le etichette

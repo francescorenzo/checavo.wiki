@@ -1,5 +1,3 @@
-# Le prove da fare
-
 Il modo in cui colleghi il cavo cambia quello che CheCavo riesce a sapere.
 
 ## Su Mac

@@ -1,5 +1,3 @@
-# Come segnalare un problema
-
 Se CheCavo ti dà un risultato strano, non parte o sbaglia un cavo, aprimi una segnalazione: mi aiuti a migliorarla.
 
 👉 **[Apri una segnalazione](https://github.com/francescorenzo/checavo/issues/new)** (serve un account GitHub, è gratuito)

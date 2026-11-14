@@ -1,5 +1,3 @@
-# Domande frequenti
-
 **L'app dice «Cavo senza chip di identificazione». Il cavo è rotto?**
 No. Molti cavi non hanno il chip (l'e-marker), soprattutto quelli da ricarica fino a 60 W. Senza chip il cavo regge al massimo 60 W, e per video e dati servono le prove con un monitor o un disco (vedi [[Le prove da fare]]).
 

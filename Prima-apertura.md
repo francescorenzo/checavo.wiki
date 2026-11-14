@@ -1,5 +1,3 @@
-# Prima apertura
-
 CheCavo non è firmata da uno sviluppatore registrato. Per questo la prima volta Mac e Windows ti chiedono una conferma. Basta farlo una volta sola.
 
 ## Quale file scaricare
